@@ -1,4 +1,4 @@
-# 👋 I turn repetitive manual work into one drag and drop
+# 👋 I automate manual data work
 
 **Tamir Leventer** · Industrial Engineering & Management graduate · data, automation and BI
 
@@ -22,7 +22,7 @@ Click a picture to run it. [Source code](https://github.com/TamirLeven/buildots-
 | [Word Search Algorithms](https://github.com/TamirLeven/Word_Search_Algorithms) | A*, hill climbing, simulated annealing, genetic algorithm |
 | [DCOP Local Search](https://github.com/TamirLeven/DCOP_Local_Search_Algorithms) | Local search for distributed constraint optimization |
 | [Shopalo Goods BI](https://github.com/TamirLeven/ShopaloGoods_BI_Project) | Data warehouse, KPIs and dashboards |
-| [MondayMerch Database](https://github.com/TamirLeven/MondayMerch_DB_Project) | Database design, SQL and Power BI |
+| [MondayMerch Database](https://github.com/TamirLeven/MondayMerch_DB_Project) | Database design and SQL |
 
 ## 🛠 Skills
 
