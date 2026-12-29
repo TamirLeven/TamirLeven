@@ -1,10 +1,17 @@
-# 👋 Hi, I'm Tamir Leventer
+# 👋 I turn repetitive manual work into one drag and drop
 
-Industrial Engineering & Management graduate working with data and automation. I like turning repetitive manual work into tools people can run themselves.
+**Tamir Leventer** · Industrial Engineering & Management graduate · data, automation and BI
+
+[![Live demos](https://img.shields.io/badge/▶_Live_demos-try_now-e5f100?style=for-the-badge)](https://tamirleven.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/tamir-leventer-04290a277/)
 
 ## 🔧 Featured: automation tools at Buildots
 
-[**buildots-automation-tools**](https://github.com/TamirLeven/buildots-automation-tools): browser, PowerShell and Python tools for validating and fixing construction project configurations. [Try the web tools](https://tamirleven.github.io/).
+| Activity Order Fixer | F62 Project Checker | MCS Link Namer |
+|---|---|---|
+| <a href="https://tamirleven.github.io/tools/activity-order-fixer.html?demo"><img src="https://tamirleven.github.io/img/activity-order-fixer.png" width="260" alt="Activity Order Fixer"></a> | <a href="https://tamirleven.github.io/tools/f62-project-checker.html?demo"><img src="https://tamirleven.github.io/img/f62-project-checker.png" width="260" alt="F62 Project Checker"></a> | <a href="https://tamirleven.github.io/tools/mcs-link-namer.html?demo"><img src="https://tamirleven.github.io/img/mcs-link-namer.png" width="260" alt="MCS Link Namer"></a> |
+
+Click a picture to run it. [Source code](https://github.com/TamirLeven/buildots-automation-tools)
 
 ## 📚 University projects
 
